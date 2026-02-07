@@ -711,11 +711,11 @@ header.main-header .header-sticky.active {
 	max-width: 14px;
 }
 
-body:has(:not(.offcanvas)) {
-	padding-right: initial !important;
-}
-
-body:has(.offcanvas) {
+html:has(.offcanvas.show),
+body:has(.offcanvas.show) {
+	overflow: hidden !important;
+	height: 100vh !important;
+	touch-action: none;
 	padding-right: 0 !important;
 }
 
@@ -780,10 +780,18 @@ body:has(.offcanvas) {
 
 .header-contact-box .icon-box {
 	margin-bottom: 15px;
+	width: 60px;
+	height: 60px;
+	background-color: var(--accent-color);
+	border-radius: 50%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin: 0 auto 15px;
 }
 
 .header-contact-box .icon-box img {
-	max-width: 36px;
+	max-width: 30px;
 	filter: brightness(0) invert(1);
 }
 
@@ -1104,7 +1112,7 @@ body:has(.offcanvas) {
 }
 
 .hero-get-started-content {
-	width: calc(55% - 35px);
+	width: 100%;
 }
 
 .hero-review-star {
@@ -1399,10 +1407,18 @@ body:has(.offcanvas) {
 
 .about-list-item .icon-box {
 	margin-right: 15px;
+	width: 50px;
+	height: 50px;
+	background-color: var(--accent-color);
+	border-radius: 50%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-shrink: 0;
 }
 
 .about-list-item .icon-box img {
-	max-width: 30px;
+	max-width: 24px;
 	transition: all 0.4s ease-in-out;
 	filter: brightness(0) invert(1);
 }
@@ -1436,7 +1452,7 @@ body:has(.offcanvas) {
 	display: flex;
 	align-items: center;
 	justify-content: center;
-	border: 1px solid var(--accent-color);
+	background-color: var(--accent-color);
 	border-radius: 50%;
 	margin-right: 20px;
 	overflow: hidden;
@@ -1532,7 +1548,7 @@ body:has(.offcanvas) {
 	display: flex;
 	justify-content: center;
 	align-items: center;
-	border: 1px solid var(--accent-color);
+	background-color: var(--accent-color);
 	border-radius: 50%;
 	margin-right: 20px;
 	transition: all 0.5s ease-in-out;
@@ -1597,7 +1613,7 @@ body:has(.offcanvas) {
 .service-readmore-btn a img {
 	max-width: 18px;
 	transition: all 0.4s ease-in-out;
-	filter: brightness(0) invert(1);
+	filter: none;
 }
 
 .service-readmore-btn a:hover img {
@@ -1701,11 +1717,19 @@ body:has(.offcanvas) {
 
 .what-do-body-box .icon-box {
 	margin-left: 20px;
+	width: 60px;
+	height: 60px;
+	background-color: var(--accent-color);
+	border-radius: 50%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
 }
 
 .what-do-body-box .icon-box img {
-	max-width: 60px;
+	max-width: 30px;
 	transition: all 0.4s ease-in-out;
+	filter: brightness(0) invert(1);
 }
 
 .what-we-do-item:hover .icon-box img {
@@ -1987,10 +2011,17 @@ body:has(.offcanvas) {
 
 .feature-list-item .icon-box {
 	margin-bottom: 20px;
+	width: 60px;
+	height: 60px;
+	background-color: var(--accent-color);
+	border-radius: 50%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
 }
 
 .feature-list-item .icon-box img {
-	max-width: 40px;
+	max-width: 30px;
 	transition: all 0.4s ease-in-out;
 	filter: brightness(0) invert(1);
 }
@@ -2168,11 +2199,11 @@ body:has(.offcanvas) {
 	max-width: 18px;
 	transition: all 0.4s ease-in-out;
 	z-index: 1;
-	filter: brightness(0) invert(1);
+	filter: none;
 }
 
 .project-btn a:hover img {
-	filter: brightness(0) invert(1);
+	filter: none;
 	transform: rotate(45deg);
 }
 
@@ -2682,7 +2713,7 @@ body:has(.offcanvas) {
 .pricing-benefit-list ul li img {
 	max-width: 20px;
 	margin-right: 15px;
-	filter: brightness(0) invert(1);
+	filter: none;
 }
 
 /************************************/
@@ -2735,7 +2766,7 @@ body:has(.offcanvas) {
 .testimonial-quote img {
 	width: 100%;
 	max-width: 30px;
-	filter: brightness(0) invert(1);
+	filter: none;
 }
 
 .testimonial-image {
@@ -3094,7 +3125,7 @@ body:has(.offcanvas) {
 }
 
 .footer-work-together .work-together-btn a:hover img {
-	filter: brightness(0) invert(1);
+	filter: none;
 	transform: rotate(45deg);
 }
 
@@ -6085,11 +6116,18 @@ body:has(.offcanvas) {
 
 .contact-info-list-item .icon-box {
 	margin-right: 15px;
+	width: 40px;
+	height: 40px;
+	background-color: var(--accent-color);
+	border-radius: 50%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
 }
 
 .contact-info-list-item .icon-box img {
 	width: 100%;
-	max-width: 30px;
+	max-width: 20px;
 	transition: all 0.3s ease-in-out;
 	filter: brightness(0) invert(1);
 }
